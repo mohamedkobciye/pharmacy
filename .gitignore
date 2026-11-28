@@ -1,0 +1,24 @@
+# Server-specific settings - database passwords (copy config.local.sample.php)
+hms/include/config.local.php
+
+# Database exports with patient data, backups, archives
+_db/*.sql
+!_db/set_lab_prices.sql
+!_db/set_lab_prices_by_name.sql
+*.zip
+*.sql.gz
+*.bak
+Claude outputs/
+hms-updated-files/
+hms-update.php
+
+# Uploaded patient files
+hms/uploads/*
+uploads/*
+
+# OS / editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
